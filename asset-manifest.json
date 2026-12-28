@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/-mitra/static/css/main.b07fb531.css",
+    "main.js": "/-mitra/static/js/main.d37d52cb.js",
+    "index.html": "/-mitra/index.html",
+    "main.b07fb531.css.map": "/-mitra/static/css/main.b07fb531.css.map",
+    "main.d37d52cb.js.map": "/-mitra/static/js/main.d37d52cb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b07fb531.css",
+    "static/js/main.d37d52cb.js"
+  ]
+}
