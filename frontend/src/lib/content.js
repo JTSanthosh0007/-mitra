@@ -35,8 +35,8 @@ export const content = {
     eventsKicker: "Four auspicious days",
     eventsTitle: "Wedding events",
     events: [
-      { key: "mehndi", name: "Mehndi Ceremony", day: "Thursday", date: "22", month: "Jan 2027", time: "6:00 PM onwards", note: "Evening Celebration", venueName: "M.R.K. A/C Function Hall", venueAddr: "Near R.T.O. Office, Radio Park, Ballari", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "Green" },
-      { key: "haldi", name: "Haldi Ceremony", day: "Friday", date: "23", month: "Jan 2027", time: "9:00 AM onwards", note: "Morning Ritual", venueName: "M.R.K. A/C Function Hall", venueAddr: "Near R.T.O. Office, Radio Park, Ballari", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "Yellow" },
+      { key: "mehndi", name: "Mehndi Ceremony", day: "Thursday", date: "22", month: "Jan 2027", time: "6:00 PM onwards", note: "Evening Celebration", venueName: "Home", venueAddr: "Renuka Nagar, Talur Road, 2nd Cross, Ballari", venueMapLink: "", dressCode: "Green" },
+      { key: "haldi", name: "Haldi Ceremony", day: "Friday", date: "23", month: "Jan 2027", time: "9:00 AM onwards", note: "Morning Ritual", venueName: "Home", venueAddr: "Renuka Nagar, Talur Road, 2nd Cross, Ballari", venueMapLink: "", dressCode: "Yellow" },
       { key: "reception", name: "Reception", day: "Friday", date: "23", month: "Jan 2027", time: "6:00 PM onwards", note: "Followed by Dinner", venueName: "M.R.K. A/C Function Hall", venueAddr: "Near R.T.O. Office, Radio Park, Ballari", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA" },
       { key: "muhurtham", name: "Muhurtham", day: "Saturday", date: "24", month: "Jan 2027", time: "9:00 AM to 9:45 AM", note: "Kumbha Lagnam", venueName: "M.R.K. A/C Function Hall", venueAddr: "Near R.T.O. Office, Radio Park, Ballari", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA" },
     ],
@@ -113,8 +113,8 @@ export const content = {
     eventsKicker: "ನಾಲ್ಕು ಮಂಗಳಕರ ದಿನಗಳು",
     eventsTitle: "ಶುಭ ಕಾರ್ಯಕ್ರಮಗಳು",
     events: [
-      { key: "mehndi", name: "ಮೆಹಂದಿ ಸಮಾರಂಭ", day: "ಗುರುವಾರ", date: "22", month: "ಜನವರಿ 2027", time: "ಸಂಜೆ 6.00 ಗಂಟೆಯಿಂದ", note: "ಸಂಜೆಯ ಸಂಭ್ರಮ", venueName: "ಎಂ.ಆರ್.ಕೆ. ಎ/ಸಿ. ಫಂಕ್ಷನ್ ಹಾಲ್", venueAddr: "ರೇಡಿಯೋ ಪಾರ್ಕ್, ಆರ್.ಟಿ.ಓ. ಕಛೇರಿ ಹತ್ತಿರ, ಬಳ್ಳಾರಿ", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "ಹಸಿರು" },
-      { key: "haldi", name: "ಹಲ್ದಿ ಸಂಸ್ಕಾರ", day: "ಶುಕ್ರವಾರ", date: "23", month: "ಜನವರಿ 2027", time: "ಬೆಳಿಗ್ಗೆ 9.00 ಗಂಟೆಯಿಂದ", note: "ಪ್ರಾತಃ ಕಾಲದ ವಿಧಿ", venueName: "ಎಂ.ಆರ್.ಕೆ. ಎ/ಸಿ. ಫಂಕ್ಷನ್ ಹಾಲ್", venueAddr: "ರೇಡಿಯೋ ಪಾರ್ಕ್, ಆರ್.ಟಿ.ಓ. ಕಛೇರಿ ಹತ್ತಿರ, ಬಳ್ಳಾರಿ", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "ಹಳದಿ" },
+      { key: "mehndi", name: "ಮೆಹಂದಿ ಸಮಾರಂಭ", day: "ಗುರುವಾರ", date: "22", month: "ಜನವರಿ 2027", time: "ಸಂಜೆ 6.00 ಗಂಟೆಯಿಂದ", note: "ಸಂಜೆಯ ಸಂಭ್ರಮ", venueName: "ಮನೆ", venueAddr: "ರೇಣುಕಾ ನಗರ, ತಾಳೂರು ರಸ್ತೆ, 2ನೇ ಕ್ರಾಸ್, ಬಳ್ಳಾರಿ", venueMapLink: "", dressCode: "ಹಸಿರು" },
+      { key: "haldi", name: "ಹಲ್ದಿ ಸಂಸ್ಕಾರ", day: "ಶುಕ್ರವಾರ", date: "23", month: "ಜನವರಿ 2027", time: "ಬೆಳಿಗ್ಗೆ 9.00 ಗಂಟೆಯಿಂದ", note: "ಪ್ರಾತಃ ಕಾಲದ ವಿಧಿ", venueName: "ಮನೆ", venueAddr: "ರೇಣುಕಾ ನಗರ, ತಾಳೂರು ರಸ್ತೆ, 2ನೇ ಕ್ರಾಸ್, ಬಳ್ಳಾರಿ", venueMapLink: "", dressCode: "ಹಳದಿ" },
       { key: "reception", name: "ಆರತಕ್ಷತೆ", day: "ಶುಕ್ರವಾರ", date: "23", month: "ಜನವರಿ 2027", time: "ಸಂಜೆ 6.00 ಗಂಟೆಯಿಂದ", note: "ನಂತರ ಭೋಜನ", venueName: "ಎಂ.ಆರ್.ಕೆ. ಎ/ಸಿ. ಫಂಕ್ಷನ್ ಹಾಲ್", venueAddr: "ರೇಡಿಯೋ ಪಾರ್ಕ್, ಆರ್.ಟಿ.ಓ. ಕಛೇರಿ ಹತ್ತಿರ, ಬಳ್ಳಾರಿ", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA" },
       { key: "muhurtham", name: "ಮಾಂಗಲ್ಯಧಾರಣೆ", day: "ಶನಿವಾರ", date: "24", month: "ಜನವರಿ 2027", time: "ಬೆಳಿಗ್ಗೆ 9.00 ರಿಂದ 9.45 ರವರೆಗೆ", note: "ಕುಂಭ ಲಗ್ನದ ಶುಭಮುಹೂರ್ತ", venueName: "ಎಂ.ಆರ್.ಕೆ. ಎ/ಸಿ. ಫಂಕ್ಷನ್ ಹಾಲ್", venueAddr: "ರೇಡಿಯೋ ಪಾರ್ಕ್, ಆರ್.ಟಿ.ಓ. ಕಛೇರಿ ಹತ್ತಿರ, ಬಳ್ಳಾರಿ", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA" },
     ],
@@ -191,8 +191,8 @@ export const content = {
     eventsKicker: "నాలుగు శుభ దినాలు",
     eventsTitle: "వివాహ కార్యక్రమాలు",
     events: [
-      { key: "mehndi", name: "మెహంది వేడుక", day: "గురువారం", date: "22", month: "జనవరి 2027", time: "సాయంత్రం 6:00 నుండి", note: "సాయంత్రం వేడుక", venueName: "ఎం.ఆర్.కె. ఎ/సి ఫంక్షన్ హాల్", venueAddr: "రేడియో పార్క్, RTO ఆఫీస్ దగ్గర, బళ్లారి", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "ఆకుపచ్చ రంగు" },
-      { key: "haldi", name: "హల్దీ వేడుక", day: "శుక్రవారం", date: "23", month: "జనవరి 2027", time: "ఉదయం 9:00 నుండి", note: "ఉదయ సంస్కారం", venueName: "ఎం.ఆర్.కె. ఎ/సి ఫంక్షన్ హాల్", venueAddr: "రేడియో పార్క్, RTO ఆఫీస్ దగ్గర, బళ్లారి", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "పసుపు రంగు" },
+      { key: "mehndi", name: "మెహంది వేడుక", day: "గురువారం", date: "22", month: "జనవరి 2027", time: "సాయంత్రం 6:00 నుండి", note: "సాయంత్రం వేడుక", venueName: "ఇల్లు", venueAddr: "రేణుకా నగర్, తలూర్ రోడ్, 2వ క్రాస్, బళ్లారి", venueMapLink: "", dressCode: "ఆకుపచ్చ రంగు" },
+      { key: "haldi", name: "హల్దీ వేడుక", day: "శుక్రవారం", date: "23", month: "జనవరి 2027", time: "ఉదయం 9:00 నుండి", note: "ఉదయ సంస్కారం", venueName: "ఇల్లు", venueAddr: "రేణుకా నగర్, తలూర్ రోడ్, 2వ క్రాస్, బళ్లారి", venueMapLink: "", dressCode: "పసుపు రంగు" },
       { key: "reception", name: "రిసెప్షన్", day: "శుక్రవారం", date: "23", month: "జనవరి 2027", time: "సాయంత్రం 6:00 నుండి", note: "భోజనంతో పాటు", venueName: "ఎం.ఆర్.కె. ఎ/సి ఫంక్షన్ హాల్", venueAddr: "రేడియో పార్క్, RTO ఆఫీస్ దగ్గర, బళ్లారి", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA" },
       { key: "muhurtham", name: "ముహూర్తం", day: "శనివారం", date: "24", month: "జనవరి 2027", time: "ఉదయం 9:00 - 9:45", note: "కుంభ లగ్నం", venueName: "ఎం.ఆర్.కె. ఎ/సి ఫంక్షన్ హాల్", venueAddr: "రేడియో పార్క్, RTO ఆఫీస్ దగ్గర, బళ్లారి", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA" },
     ],
