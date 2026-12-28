@@ -35,7 +35,7 @@ export const content = {
     eventsKicker: "Three auspicious days",
     eventsTitle: "Wedding events",
     events: [
-      { key: "haldi", name: "Haldi ceremony", day: "Thursday", date: "23", month: "January 2027", time: "7:00 AM – 10:00 AM", note: "Morning Ritual", venueName: "Shree Guru Bhasveshwara Nilaya", venueAddr: "Kuvempu Nagar, 3rd Cross, Ballari", dressCode: "Yellow" },
+      { key: "haldi", name: "Haldi ceremony", day: "Thursday", date: "23", month: "January 2027", time: "7:00 AM – 10:00 AM", note: "Morning Ritual", venueName: "Shree Guru Bhasveshwara Nilaya", venueAddr: "200 3rd Cross Rd, Kuvempu Nagar, Ballari", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "Yellow" },
       { key: "reception", name: "Reception", day: "Saturday", date: "23", month: "January 2027", time: "7:00 PM onwards", note: "Followed by Dinner" },
       { key: "muhurtham", name: "Muhurtham", day: "Sunday", date: "24", month: "January 2027", time: "9:00 AM – 9:45 AM", note: "Kumbha Lagnam" },
     ],
@@ -112,7 +112,7 @@ export const content = {
     eventsKicker: "ಮೂರು ಮಂಗಳಕರ ದಿನಗಳು",
     eventsTitle: "ಶುಭ ಕಾರ್ಯಕ್ರಮಗಳು",
     events: [
-      { key: "haldi", name: "ಹಲ್ದಿ ಸಂಸ್ಕಾರ", day: "ಗುರುವಾರ", date: "23", month: "ಜನವರಿ 2027", time: "ಬೆಳಿಗ್ಗೆ 7.00 ರಿಂದ 10.00 ರವರೆಗೆ", note: "ಪ್ರಾತಃ ಕಾಲದ ವಿಧಿ", venueName: "ಶ್ರೀ ಗುರು ಭಾಸ್ವೇಶ್ವರ ನಿಲಯ", venueAddr: "ಕುವೆಂಪು ನಗರ, 3ನೇ ಕ್ರಾಸ್, ಬಳ್ಳಾರಿ", dressCode: "ಹಳದಿ" },
+      { key: "haldi", name: "ಹಲ್ದಿ ಸಂಸ್ಕಾರ", day: "ಗುರುವಾರ", date: "23", month: "ಜನವರಿ 2027", time: "ಬೆಳಿಗ್ಗೆ 7.00 ರಿಂದ 10.00 ರವರೆಗೆ", note: "ಪ್ರಾತಃ ಕಾಲದ ವಿಧಿ", venueName: "ಶ್ರೀ ಗುರು ಭಾಸ್ವೇಶ್ವರ ನಿಲಯ", venueAddr: "200 3ನೇ ಕ್ರಾಸ್ ರಸ್ತೆ, ಕುವೆಂಪು ನಗರ, ಬಳ್ಳಾರಿ", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "ಹಳದಿ" },
       { key: "reception", name: "ಆರತಕ್ಷತೆ", day: "ಶನಿವಾರ", date: "23", month: "ಜನವರಿ 2027", time: "ಸಂಜೆ 7.00 ಗಂಟೆಯಿಂದ", note: "ನಂತರ ಭೋಜನ" },
       { key: "muhurtham", name: "ಮಾಂಗಲ್ಯಧಾರಣೆ", day: "ಭಾನುವಾರ", date: "24", month: "ಜನವರಿ 2027", time: "ಬೆಳಿಗ್ಗೆ 9.00 ರಿಂದ 9.45 ರವರೆಗೆ", note: "ಕುಂಭ ಲಗ್ನದ ಶುಭಮುಹೂರ್ತ" },
     ],
@@ -189,7 +189,7 @@ export const content = {
     eventsKicker: "మూడు శుభ దినాలు",
     eventsTitle: "వివాహ కార్యక్రమాలు",
     events: [
-      { key: "haldi", name: "హల్దీ వేడుక", day: "గురువారం", date: "23", month: "జనవరి 2027", time: "ఉదయం 7:00 - 10:00", note: "ఉదయ సంస్కారం", venueName: "శ్రీ గురు భాస్వేశ్వర నిలయం", venueAddr: "కువెంపు నగర్, 3వ క్రాస్, బళ్లారి", dressCode: "పసుపు రంగు" },
+      { key: "haldi", name: "హల్దీ వేడుక", day: "గురువారం", date: "23", month: "జనవరి 2027", time: "ఉదయం 7:00 - 10:00", note: "ఉదయ సంస్కారం", venueName: "శ్రీ గురు భాస్వేశ్వర నిలయం", venueAddr: "200 3వ క్రాస్ రోడ్, కువెంపు నగర్, బళ్లారి", venueMapLink: "https://maps.app.goo.gl/ktXTMTVio5kiF6tXA", dressCode: "పసుపు రంగు" },
       { key: "reception", name: "రిసెప్షన్", day: "శనివారం", date: "23", month: "జనవరి 2027", time: "సాయంత్రం 7:00 నుండి", note: "భోజనంతో పాటు" },
       { key: "muhurtham", name: "ముహూర్తం", day: "ఆదివారం", date: "24", month: "జనవరి 2027", time: "ఉదయం 9:00 - 9:45", note: "కుంభ లగ్నం" },
     ],

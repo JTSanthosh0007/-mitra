@@ -8,7 +8,8 @@ const EventCard = ({ e, i, t, kn }) => {
   const venueName = e.venueName || t.venueName;
   const venueAddr = e.venueAddr || t.venueAddr;
   const venueQuery = e.venueName ? `${e.venueName}, ${e.venueAddr}` : `${t.venueName}, ${t.venueAddr}`;
-  const mapDirections = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(venueQuery)}`;
+  // Use direct map link if provided, otherwise generate from query
+  const mapDirections = e.venueMapLink || `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(venueQuery)}`;
   
   return (
     <motion.article
