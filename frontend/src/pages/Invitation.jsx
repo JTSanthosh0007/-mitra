@@ -11,7 +11,6 @@ import { Couple } from "@/components/wedding/Couple";
 import { PreWedding } from "@/components/wedding/PreWedding";
 import { Events } from "@/components/wedding/Events";
 import { Countdown } from "@/components/wedding/Countdown";
-import { Tokyo } from "@/components/wedding/Tokyo";
 import { Venue } from "@/components/wedding/Venue";
 import { Rsvp } from "@/components/wedding/Rsvp";
 import { Footer } from "@/components/wedding/Footer";
@@ -89,7 +88,6 @@ export default function Invitation() {
           <PreWedding />
           <Events />
           <Countdown />
-          <Tokyo />
           <Venue />
           <Rsvp guest={guest} />
           <Footer />
