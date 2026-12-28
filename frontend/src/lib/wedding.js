@@ -9,8 +9,8 @@ export const MAP_EMBED = `https://www.google.com/maps?q=${encodeURIComponent(VEN
 export const MAP_DIRECTIONS = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(VENUE_QUERY)}`;
 export const PHONES = ["88613 12616", "63664 56516"];
 
-export const calendarLink = (title, start, end) =>
-  `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${start}/${end}&location=${encodeURIComponent(VENUE_QUERY)}`;
+export const calendarLink = (title, start, end, venue) =>
+  `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${start}/${end}&location=${encodeURIComponent(venue || VENUE_QUERY)}`;
 
 export const EVENT_TIMES = {
   haldi: { start: "20270123T013000Z", end: "20270123T043000Z" }, // 7 AM - 10 AM IST
