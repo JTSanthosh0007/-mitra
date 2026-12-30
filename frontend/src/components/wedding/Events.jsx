@@ -38,7 +38,7 @@ const EventCard = ({ e, i, t, kn }) => {
       )}
       <div className="mt-8 flex flex-wrap gap-3">
         <a href={mapDirections} target="_blank" rel="noreferrer" data-testid={`event-directions-${e.key}`} className="font-label rounded-full border border-[#C59B27] px-5 py-2 text-xs uppercase tracking-[0.18em] transition-colors duration-300 hover:bg-[#C59B27] hover:text-[#4A0B17]">{t.directions}</a>
-        <a href={calendarLink(`${e.name} · Anil & Mitra`, EVENT_TIMES[e.key].start, EVENT_TIMES[e.key].end, venueQuery)} target="_blank" rel="noreferrer" data-testid={`event-calendar-${e.key}`} className="font-label inline-flex items-center gap-2 rounded-full px-5 py-2 text-xs uppercase tracking-[0.18em] underline-offset-4 hover:underline"><CalendarPlus className="h-4 w-4" />{t.addCal}</a>
+        <a href={calendarLink(`${e.name} · Mitra & Anil`, EVENT_TIMES[e.key].start, EVENT_TIMES[e.key].end, venueQuery)} target="_blank" rel="noreferrer" data-testid={`event-calendar-${e.key}`} className="font-label inline-flex items-center gap-2 rounded-full px-5 py-2 text-xs uppercase tracking-[0.18em] underline-offset-4 hover:underline"><CalendarPlus className="h-4 w-4" />{t.addCal}</a>
       </div>
     </motion.article>
   );
