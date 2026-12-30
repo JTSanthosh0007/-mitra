@@ -45,8 +45,8 @@ export default function Invitation() {
   useEffect(() => {
     document.documentElement.lang = lang;
     const titles = {
-      kn: "ಅನಿಲ್ ಮತ್ತು ಮಿತ್ರ · ವಿವಾಹ ಆಹ್ವಾನ",
-      te: "అనిల్ మరియు మిత్ర · వివాహ ఆహ్వాన",
+      kn: "ಮಿತ್ರ ಮತ್ತು ಅನಿಲ್ · ವಿವಾಹ ಆಹ್ವಾನ",
+      te: "మిత్ర మరియు అనిల్ · వివాహ ఆహ్వాన",
       en: "Mitra & Anil · Wedding Invitation"
     };
     document.title = titles[lang] || titles.en;
@@ -78,7 +78,7 @@ export default function Invitation() {
   return (
     <LangContext.Provider value={ctx}>
       <div data-lang={lang} className="relative">
-        <audio ref={audio} src={asset("inkem-kaavaale.webm")} loop preload="none" onPause={() => setPlaying(false)} onPlay={() => setPlaying(true)} />
+        <audio ref={audio} src={asset("kalyana-vayasu.webm")} loop preload="none" onPause={() => setPlaying(false)} onPlay={() => setPlaying(true)} />
         {!gateGone && <Gate guest={guest} onOpen={onOpen} onDone={() => setGateGone(true)} />}
         <main>
           <Hero show={revealed} />

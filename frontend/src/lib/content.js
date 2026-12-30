@@ -1,6 +1,6 @@
 const shloka = ["ಕಲ್ಯಾಣಾದ್ಭುತ ಗಾತ್ರಾಯ । ಕಾಮಿತಾರ್ಥ ಪ್ರದಾಯಿನೇ ॥", "ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾಯ । ಶ್ರೀನಿವಾಸಾಯ ಮಂಗಳಮ್ ॥"];
 const shlokaTE = ["కల్యాణాద్భుత గాత్రాయ । కామితార్థ ప్రదాయినే ॥", "శ్రీమద్వేంకటనాథాయ । శ్రీనివాసాయ మంగళం ॥"];
-const marquee = ["Srirasthu", "ಶ್ರೀರಸ್ತು", "Shubhamasthu", "ಶುಭಮಸ್ತು", "Kalyanamasthu", "ಕಲ್ಯಾಣಮಸ್ತು", "Anil weds Mitra", "24 · 01 · 2027"];
+const marquee = ["Srirasthu", "ಶ್ರೀರಸ್ತು", "Shubhamasthu", "ಶುಭಮಸ್ತು", "Kalyanamasthu", "ಕಲ್ಯಾಣಮಸ್ತು", "Mitra weds Anil", "24 · 01 · 2027"];
 
 export const content = {
   en: {
