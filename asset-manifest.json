@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/-mitra/static/css/main.b07fb531.css",
-    "main.js": "/-mitra/static/js/main.c9b41a6e.js",
+    "main.js": "/-mitra/static/js/main.f5823fc8.js",
     "index.html": "/-mitra/index.html",
     "main.b07fb531.css.map": "/-mitra/static/css/main.b07fb531.css.map",
-    "main.c9b41a6e.js.map": "/-mitra/static/js/main.c9b41a6e.js.map"
+    "main.f5823fc8.js.map": "/-mitra/static/js/main.f5823fc8.js.map"
   },
   "entrypoints": [
     "static/css/main.b07fb531.css",
-    "static/js/main.c9b41a6e.js"
+    "static/js/main.f5823fc8.js"
   ]
 }
