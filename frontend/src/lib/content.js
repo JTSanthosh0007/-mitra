@@ -79,7 +79,7 @@ export const content = {
     whatsapp: "WhatsApp",
     copy: "Copy Link",
     copied: "Link copied",
-    shareText: "You are invited to the wedding of Chi.Kum.Sou. B.Sai Mitra & Chi. J.T.Anil — Saturday, 24 January 2027, M.R.K. A/C Function Hall, Ballari.",
+    shareText: "You are invited to the wedding of Chi.Kum.Sou. B.Sai Mitra weds Chi. J.T.Anil — Saturday, 24 January 2027, M.R.K. A/C Function Hall, Ballari.",
   },
   kn: {
     ganesha: "॥ ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ॥",
@@ -157,7 +157,7 @@ export const content = {
     whatsapp: "ವಾಟ್ಸ್‌ಆ್ಯಪ್",
     copy: "ಲಿಂಕ್ ನಕಲಿಸಿ",
     copied: "ಲಿಂಕ್ ನಕಲಿಸಲಾಗಿದೆ",
-    shareText: "ಚಿ॥ಕು॥ಸೌ॥ ಮಿತ್ರ ಮತ್ತು ಚಿ॥ ಜೆ.ಟಿ. ಅನಿಲ್ ಇವರ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ಆತ್ಮೀಯ ಆಹ್ವಾನ — ಭಾನುವಾರ, 24 ಜನವರಿ 2027, ಎಂ.ಆರ್.ಕೆ. ಎ/ಸಿ. ಫಂಕ್ಷನ್ ಹಾಲ್, ಬಳ್ಳಾರಿ.",
+    shareText: "ಚಿ॥ಕು॥ಸೌ॥ ಮಿತ್ರ ಜೊತೆ ಚಿ॥ ಜೆ.ಟಿ. ಅನಿಲ್ ಇವರ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ಆತ್ಮೀಯ ಆಹ್ವಾನ — ಭಾನುವಾರ, 24 ಜನವರಿ 2027, ಎಂ.ಆರ್.ಕೆ. ಎ/ಸಿ. ಫಂಕ್ಷನ್ ಹಾಲ್, ಬಳ್ಳಾರಿ.",
   },
   te: {
     ganesha: "|| శ్రీ గణేశాయ నమః ||",
@@ -235,6 +235,6 @@ export const content = {
     whatsapp: "వాట్సాప్",
     copy: "లింక్ కాపీ చేయండి",
     copied: "లింక్ కాపీ అయింది",
-    shareText: "చి.కు.సౌ. మిత్ర & చి. J.T. అనిల్ వివాహానికి మీకు ఆహ్వానం — ఆదివారం, 24 జనవరి 2027, ఎం.ఆర్.కె. ఎ/సి ఫంక్షన్ హాల్, బళ్లారి.",
+    shareText: "చి.కు.సౌ. మిత్ర వివాహం చి. J.T. అనిల్ — ఆదివారం, 24 జనవరి 2027, ఎం.ఆర్.కె. ఎ/సి ఫంక్షన్ హాల్, బళ్లారి.",
   },
 };

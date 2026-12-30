@@ -45,9 +45,9 @@ export default function Invitation() {
   useEffect(() => {
     document.documentElement.lang = lang;
     const titles = {
-      kn: "ಮಿತ್ರ ಮತ್ತು ಅನಿಲ್ · ವಿವಾಹ ಆಹ್ವಾನ",
-      te: "మిత్ర మరియు అనిల్ · వివాహ ఆహ్వాన",
-      en: "Mitra & Anil · Wedding Invitation"
+      kn: "ಮಿತ್ರ ಜೊತೆ ಅನಿಲ್ · ವಿವಾಹ ಆಹ್ವಾನ",
+      te: "మిత్ర వివాహం అనిల్ · వివాహ ఆహ్వాన",
+      en: "Mitra weds Anil · Wedding Invitation"
     };
     document.title = titles[lang] || titles.en;
   }, [lang]);

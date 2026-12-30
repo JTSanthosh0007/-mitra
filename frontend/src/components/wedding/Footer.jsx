@@ -38,7 +38,7 @@ export const Footer = () => {
         </div>
         <div className="mt-16 flex items-center justify-center gap-3">
           <LogoMark className="h-9 w-9" />
-          <span className="font-script text-3xl text-[#F4E3B5]">Mitra &amp; Anil</span>
+          <span className="font-script text-3xl text-[#F4E3B5]">Mitra weds Anil</span>
         </div>
         <p className="font-label mt-2 text-xs tracking-[0.3em] text-[#E8D8B5]">24 · 01 · 2027 · BALLARI</p>
       </Reveal>
