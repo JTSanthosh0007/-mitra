@@ -31,7 +31,7 @@ export const content = {
     coupleTitle: "The Bride & Groom",
     relAfter: false,
     bride: { title: "Chi.Kum.Sou.", name: "B.Sai Mitra", quals: "", rel: "Only daughter of", parents: "Smt Bollu Kavitha & Sri Bollu Dhanunjaya Reddy", addr: "Renuka Nagar, Talur Road, 2nd Cross, Ballari\nCell: 9849361275, 9035674285" },
-    groom: { title: "Chi.", name: "J.T.Anil", quals: "", rel: "Elder Son of", parents: "Smt. J.T.Saroja & Snj. T.Ramanjineya Shetty", addr: "Kuvempu Nagar, Ballari" },
+    groom: { title: "Chi.", name: "J.T.Anil", quals: "", rel: "Elder Son of", parents: "Smt. J.T.Saroja & Sri. T.Ramanjineya Shetty", addr: "Shree Guru Bhasveshwara Nilaya, 200 3rd Cross Rd, Kuvempu Nagar, Ballari" },
     eventsKicker: "Four auspicious days",
     eventsTitle: "Wedding events",
     events: [
@@ -69,7 +69,7 @@ export const content = {
     error: "Could not send. Please try again.",
     nameReq: "Please enter your name",
     hostsLabel: "Awaiting your Presence",
-    hosts: "Likhith Reddy, Viswas Reddy, Dheeraj Reddy",
+    hosts: "Likith Reddy, Vishwas Reddy, Dheeraj Reddy",
     hostsAddr: "Muripudi",
     cell: "Cell",
     complimentsLabel: "With best compliments from",
